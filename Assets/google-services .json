@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "475918153476",
+    "project_id": "bubble-shooter---rabbit-world",
+    "storage_bucket": "bubble-shooter---rabbit-world.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475918153476:android:5139da132aa41932244251",
+        "android_client_info": {
+          "package_name": "com.AnshJainGlobalNetworksLLP.BubbleShooterRabbitWorld"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCGMk58GFZ61T3Q7KojXTuQCtog7JtRECE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
